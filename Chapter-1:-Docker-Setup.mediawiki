@@ -6,24 +6,24 @@ __TOC__
 == 1.0 Objective and Time Estimation ==
 
 ;Objective
-: To go through all of the provided general course prep and ensure I am ready for the course.
+: To setup docker.
 
 
 ;Time estimated 
-: 3h; taken XXX h; date started: 2024-01-XX; date completed: 2024-01-XX
+: 20min; taken 15min h; date started: 2024-01-11; date completed: 2024-01-11
 
 
 === 1.1 Progress===
 
-;Activity 1
-: Notes ...
+;Activity 1: Installation
+: The first step was to install docker for windows from: https://www.docker.com/products/docker-desktop/. Installation was simple and straight forward.
 
-;Activity 2
-: Notes ...
+;Activity 2: Running Docker
+: The second step was to pull and run the specific container for BCB420 setup by our professor from: https://hub.docker.com/r/risserlin/bcb420-base-image. The only changes I had to make were altering "$(pwd)" to ${PWD} to account for my windows machine rather than using a linux machine. This task took a bit of time as I realized I was trying to run the container with "winter2024" in my parameters when I had previously pulled "latest" instead. Issues were resolved when I removed "winter2024" from the original given script to "latest".
 
-=== 1.2 Conclusion and outlook===
+=== 1.2 Conclusion and Outlook===
 
-Describe ...
+Docker is not successfully setup and the class container can be run. Further application will be done soon to incorporate using R and Rstudio with docker.
 
 {{Vspace}}
 
