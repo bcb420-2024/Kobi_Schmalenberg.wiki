@@ -10,15 +10,15 @@ __TOC__
 
 
 ;Time estimated 
-: 3h; taken XXX h; date started: 2024-01-XX; date completed: 2024-01-XX
+: 3h; taken XXX h; date started: 2024-01-16; date completed: 2024-01-XX
 
 
 === 2.1 Progress===
 
-;Activity 1
+;Activity 1: Assigned Readings
 : Notes ...
 
-;Activity 2
+;Activity 2: Course Prep Wiki Review
 : Notes ...
 
 === 2.2 Conclusion and outlook===
