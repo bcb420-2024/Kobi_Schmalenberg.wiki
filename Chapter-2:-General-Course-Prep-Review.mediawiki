@@ -18,6 +18,7 @@ __TOC__
 ;Activity 1: Assigned Readings
 : From the article on the 5 pillars of computational reproducibility I've derived that reproducibility is absolutely necessary and can have major/malicious impacts when not incorporated into scientific research. The 5 pillars are Literate Programming, Code Version Control, Compute Environment Control, Persistent Data Sharing, and Documentation. One way to ensure reproducibility of a sequence of scripts can be to incorporate a master script with the necessary commands already ready for use.
 : Literate programming is often performed by including code snippets with results and text analyses. Typically written in R markdown, but can also be done in a variety of software including LaTex.
+: Version control can often take the form of online repositories(like GitHub) where each team member/researcher has access to the main branch and creates their own local branches in order to write, edit, and test code before submitting it into the main branch. These controls also maintain a history of changes made in the case things breakdown or a team member makes a mistake.
 
 ;Activity 2: Course Prep Wiki Review
 : Notes ...
