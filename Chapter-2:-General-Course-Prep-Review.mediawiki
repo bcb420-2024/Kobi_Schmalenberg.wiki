@@ -21,7 +21,7 @@ __TOC__
 : Version control can often take the form of online repositories(like GitHub) where each team member/researcher has access to the main branch and creates their own local branches in order to write, edit, and test code before submitting it into the main branch. These controls also maintain a history of changes made in the case things breakdown or a team member makes a mistake.
 : Environment control can take the form of containerizing your environment such that others in the future can utilize the necessary software/operating system with the version of when the original research was performed rather than having future researchers downgrade their own versions of the software/operating systems. Containers are also less storage heavy in comparison with virtual machines.
 : Data sharing is important and should not be provided under "reasonable request" as this requires man-power to deal with all of the requests as well as resources for file sharing if the data is large. Data in reproducible research should be readily available.
-
+: Documenting research as well as each step of your code such that it is human-readable and easy to understand without knowing the code is highly necessary. README files should always be included in a shared repository of data/software and should include all the necessary preamble and setup for further implementation.
 
 ;Activity 2: Course Prep Wiki Review
 : Notes ...
