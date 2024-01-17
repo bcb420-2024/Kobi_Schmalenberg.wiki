@@ -3,7 +3,7 @@ __TOC__
 
 
 <!-- BEGIN template for one entry -->
-== 2.0 Objective and Time Estimation ==
+= 2.0 Objective and Time Estimation =
 
 ;Objective
 : To go through all of the provided general course prep and ensure I am ready for the course.
@@ -13,22 +13,13 @@ __TOC__
 : 3h; taken XXX h; date started: 2024-01-16; date completed: 2024-01-XX
 
 
-=== 2.1 Progress ===
+= 2.1 Progress =
 
-;Activity 1: Assigned Readings
-: From the article on the 5 pillars of computational reproducibility I've derived that reproducibility is absolutely necessary and can have major/malicious impacts when not incorporated into scientific research. The 5 pillars are Literate Programming, Code Version Control, Compute Environment Control, Persistent Data Sharing, and Documentation. One way to ensure reproducibility of a sequence of scripts can be to incorporate a master script with the necessary commands already ready for use.
-: Literate programming is often performed by including code snippets with results and text analyses. Typically written in R markdown, but can also be done in a variety of software including LaTex.
-: Version control can often take the form of online repositories(like GitHub) where each team member/researcher has access to the main branch and creates their own local branches in order to write, edit, and test code before submitting it into the main branch. These controls also maintain a history of changes made in the case things breakdown or a team member makes a mistake.
-: Environment control can take the form of containerizing your environment such that others in the future can utilize the necessary software/operating system with the version of when the original research was performed rather than having future researchers downgrade their own versions of the software/operating systems. Containers are also less storage heavy in comparison with virtual machines.
-: Data sharing is important and should not be provided under "reasonable request" as this requires man-power to deal with all of the requests as well as resources for file sharing if the data is large. Data in reproducible research should be readily available.
-: Documenting research as well as each step of your code such that it is human-readable and easy to understand without knowing the code is highly necessary. README files should always be included in a shared repository of data/software and should include all the necessary preamble and setup for further implementation.
-<hr>
-: While reading the reproducibility...with bioinformatics workflow managers paper I've devised that while the use of custom pipelines for analyses has helped in general, the use of workflow managers is a much more robust solution and is better for error-prevention. Bioinformatics workflow managers offer integration with containers, package managers, and cloud computing, while providing automatic resource management. In general, workflow managers allow data persistence, portability, scalability, and re-entrance into a workflow through their multitude of functionalities including package managers, cloud computing, and containers.
+*: [https://bcb420-2024.github.io/General_course_prep/wiki.html] chapter 2 has a useful collection of basic syntax commands and use of HTML in MediaWiki.
 
-;Activity 2: Course Prep Wiki Review
-: [https://bcb420-2024.github.io/General_course_prep/wiki.html] chapter 2 has a useful collection of basic syntax commands and use of HTML in MediaWiki.
+*: A potentially very useful package to use throughout this course for writing code is to use GeSHi and opening/closing the source tag(HTML).
 
-=== 2.2 Conclusion and outlook ===
+= 2.2 Conclusion and outlook =
 
 Describe ...
 
