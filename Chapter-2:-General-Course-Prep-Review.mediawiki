@@ -25,11 +25,11 @@ __TOC__
 : Looking through data backup best practices...I haven't done this in a while, though most of my important files are in the cloud and all my phone photos are as well. I used to always keep backups and had a large collection of movies and shows on my external SSDs. After losing one in an airplane, and losing one due to SSD corruption, I've decided that I won't keep doing that and I'll use the cloud from now on. I don't need an insane amount of space so free software works fine for me. I don't really value my files all that much, any programming projects are either on GitHub safe and sound or are in the cloud. Phone backups are also on the cloud for my device or through Google. The biggest pain if my laptop or desktop fails is reconfiguring everything, redownloading everything, and making things the way it used to be. 
 
 ; Nettiquette
-: Most topics in this section seem very trivial and obvious...As a 21yr old, my life experience up to this point leads me in the right direction for using the wider network respectfully and righteously automatically.
+: Most topics in this section seem very trivial and obvious...As a 21yr old, my life experience up to this point leads me in the right direction for using the wider network respectfully and righteously automatically. 
 
 = 2.2 Conclusion and outlook =
 
-Describe ...
+The wiki houses a lot of useful information and I will likely refer back to it in times of crisis. Though, a simple Google search typically does the trick as well. Now that I've consulted the general prep wiki, I can move forward with reviewing R basics, or in my case, '''learning''' R basics...
 
 {{Vspace}}
 
