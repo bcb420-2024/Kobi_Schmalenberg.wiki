@@ -8,6 +8,7 @@ Welcome to the Kobi Schmalenberg BCB420 Course Journal!
 
 === About Me ===
 '''Program''': Bioinformatics and Computational Biology Specialist, Computer Science Major
+
 '''Contact Email''': kobi.schmalenberg@mail.utoronto.ca
 
 # [Chapter 1: Docker Setup](https://github.com/bcb420-2024/Kobi_Schmalenberg/wiki/Chapter-1:-Docker-Setup)
