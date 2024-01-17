@@ -1,5 +1,5 @@
 __TOC__
-===3.1 Week 1===
+=3.1 Week 1=
 ;5 Pillars of Computational Reproducibility:
 : From the article on the 5 pillars of computational reproducibility I've derived that reproducibility is absolutely necessary and can have major/malicious impacts when not incorporated into scientific research. The 5 pillars are Literate Programming, Code Version Control, Compute Environment Control, Persistent Data Sharing, and Documentation. One way to ensure reproducibility of a sequence of scripts can be to incorporate a master script with the necessary commands already ready for use.
 : Literate programming is often performed by including code snippets with results and text analyses. Typically written in R markdown, but can also be done in a variety of software including LaTex.
@@ -12,5 +12,5 @@ __TOC__
 
 <hr>
 
-===3.2 Week 2:===
+=3.2 Week 2:=
 ;TBD
