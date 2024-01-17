@@ -11,7 +11,7 @@ Welcome to the Kobi Schmalenberg BCB420 Course Journal!
 
 '''Contact Email''': kobi.schmalenberg@mail.utoronto.ca
 
+# [[Chapter 0: Assigned Course Readings]]
 # [[Chapter 1: Docker Setup]]
 # [[Chapter 2: General Course Prep Review]]
-# [[Chapter 3: Assigned Course Readings]]
-# [[Chapter 4: Plagiarism]]
+# [[Chapter 3: Plagiarism]]
