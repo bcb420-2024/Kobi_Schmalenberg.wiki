@@ -6,16 +6,20 @@ __TOC__
 = 3.0 Objective and Time Estimation =
 
 ;Objective
-: To go through and understand the plagiarism module of the course wiki.
+: To go through and understand the [https://bcb420-2024.github.io/General_course_prep/plagiarism.html plagiarism module] of the course wiki.
 
 
 ;Time estimated 
-: 20min; taken XXX h; date started: 2024-01-XX; date completed: 2024-01-XX
+: 20min; taken XXX h; date started: 2024-01-16; date completed: 2024-01-16
 
 
 = 3.1 Progress =
 
-Text ...
+; Plagiarism is '''BAD'''
+: Don't plagiarize even if it is now more normalized. Personally, I heavily advocate for justice in any realm and I cannot stand injustice when I see it live. I haven't been one to plagiarize even when it would make my life a lot easier. I love to learn, I won't if I plagiarize. It's as simple as that.
+
+; Referencing
+: As a note, I should use the text tag to organize citations, use APA citation styling, forum post references must include the author.
 
 = 3.2 Conclusion and outlook =
 
