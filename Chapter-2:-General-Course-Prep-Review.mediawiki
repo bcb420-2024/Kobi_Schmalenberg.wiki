@@ -26,7 +26,7 @@ __TOC__
 : While reading the reproducibility...with bioinformatics workflow managers paper I've devised that while the use of custom pipelines for analyses has helped in general, the use of workflow managers is a much more robust solution and is better for error-prevention. Bioinformatics workflow managers offer integration with containers, package managers, and cloud computing, while providing automatic resource management. In general, workflow managers allow data persistence, portability, scalability, and re-entrance into a workflow through their multitude of functionalities including package managers, cloud computing, and containers.
 
 ;Activity 2: Course Prep Wiki Review
-: Notes ...
+: [https://bcb420-2024.github.io/General_course_prep/wiki.html] chapter 2 has a useful collection of basic syntax commands and use of HTML in MediaWiki.
 
 === 2.2 Conclusion and outlook ===
 
