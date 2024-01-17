@@ -10,7 +10,7 @@ __TOC__
 
 
 ;Time estimated 
-: 20min; taken XXX h; date started: 2024-01-16; date completed: 2024-01-16
+: 20min; taken 10min; date started: 2024-01-16; date completed: 2024-01-16
 
 
 = 3.1 Progress =
@@ -23,7 +23,9 @@ __TOC__
 
 = 3.2 Conclusion and outlook =
 
-Describe ...
+I WILL NOT PLAGIARIZE I WILL NOT PLAGIARIZE I WILL NOT PLAGIARIZE I WILL NOT PLAGIARIZE I WILL NOT PLAGIARIZE I WILL NOT PLAGIARIZE!
+
+In all seriousness, the conclusion of this chapter is to remember the importance of referencing, and that it is much better to reference unnecessarily than to not reference properly and risk academic dishonesty or worse, mistrust in the entire life science/computer science community.
 
 {{Vspace}}
 
