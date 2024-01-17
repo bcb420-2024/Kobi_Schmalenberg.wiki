@@ -6,7 +6,7 @@ __TOC__
 = 2.0 Objective and Time Estimation =
 
 ;Objective
-: To go through all of the provided general course prep and ensure I am ready for the course.
+: To go through all of the provided [https://bcb420-2024.github.io/General_course_prep/wiki.html general course prep] and ensure I am ready for the course.
 
 
 ;Time estimated 
@@ -16,7 +16,7 @@ __TOC__
 = 2.1 Progress =
 
 ; MediaWiki Syntax and Functionality
-: [https://bcb420-2024.github.io/General_course_prep/wiki.html] chapter 2 has a useful collection of basic syntax commands and use of HTML in MediaWiki.
+: [https://bcb420-2024.github.io/General_course_prep/wiki.html Chapter 2] has a useful collection of basic syntax commands and use of HTML in MediaWiki.
 
 ; Code in MediaWiki
 : A potentially very useful package to use throughout this course for writing code is to use GeSHi and opening/closing the source tag(HTML).
