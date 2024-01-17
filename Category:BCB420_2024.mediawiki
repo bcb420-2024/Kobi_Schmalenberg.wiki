@@ -1,1 +1,0 @@
-Main category page for my course BCB420.
