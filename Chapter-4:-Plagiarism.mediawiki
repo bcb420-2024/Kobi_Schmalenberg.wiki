@@ -1,0 +1,26 @@
+
+__TOC__
+
+
+<!-- BEGIN template for one entry -->
+= 4.0 Objective and Time Estimation =
+
+;Objective
+: To go through and understand the plagiarism module of the course wiki.
+
+
+;Time estimated 
+: 20min; taken XXX h; date started: 2024-01-XX; date completed: 2024-01-XX
+
+
+= 4.1 Progress =
+
+Text ...
+
+= 4.2 Conclusion and outlook =
+
+Describe ...
+
+{{Vspace}}
+
+<!-- END of template for one entry -->
