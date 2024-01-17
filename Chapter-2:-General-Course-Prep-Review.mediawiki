@@ -19,6 +19,8 @@ __TOC__
 
 *: A potentially very useful package to use throughout this course for writing code is to use GeSHi and opening/closing the source tag(HTML).
 
+*: Looking through data backup best practices...I haven't done this in a while, though most of my important files are in the cloud and all my phone photos are as well. I used to always keep backups and had a large collection of movies and shows on my external SSDs. After losing one in an airplane, and losing one due to SSD corruption, I've decided that I won't keep doing that and I'll use the cloud from now on. I don't need an insane amount of space so free software works fine for me. I don't really value my files all that much, any programming projects are either on GitHub safe and sound or are in the cloud. Phone backups are also on the cloud for my device or through Google. The biggest pain if my laptop or desktop fails is reconfiguring everything, redownloading everything, and making things the way it used to be. 
+
 = 2.2 Conclusion and outlook =
 
 Describe ...
