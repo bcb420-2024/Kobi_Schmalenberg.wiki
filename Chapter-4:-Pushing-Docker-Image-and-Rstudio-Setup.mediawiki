@@ -1,0 +1,30 @@
+
+__TOC__
+
+
+<!-- BEGIN template for one entry -->
+= 4.0 Objective and Time Estimation =
+
+;Objective
+: To create my own image of docker based off the course image and begin with Rstudio on the image.
+
+
+;Time estimated 
+: 1hour; taken xxmin h; date started: 2024-01-18; date completed: 2024-01-XX
+
+
+= 4.1 Progress=
+
+;Activity 1: Image Creation and Pushing to Docker/Git Hub
+: For this I ran the following command in powershell <pre>docker commit -p <course image ID> <myusername>/bcb420image:version1 </pre>. In order to even find the course image ID I had to run <pre> docker image ls </pre> first. I then needed to push this to my dockerhub repository. To do this I ran <pre> docker logout </pre> and <pre> docker login </pre> followed by my login credentials before running <pre> docker push <myusername>/bcb420image:version1 </pre> to push to dockerhub.
+
+;Activity 2: RStudio Setup and Homework Assignment
+: placeholder
+
+= 4.2 Conclusion and Outlook=
+
+placeholder
+
+{{Vspace}}
+
+<!-- END of template for one entry -->
