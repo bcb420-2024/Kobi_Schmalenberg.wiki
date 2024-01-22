@@ -60,7 +60,7 @@ which computes the fold change for each gene, each gene is simply assigned rando
 
 = 4.2 Conclusion and Outlook=
 
-placeholder
+There are some very useful pieces of R learned from this homework task that will most likely come up in future tests and assignments. Most notably include matrix() used to create the 5x10 matrix of randomly sampled values from 1 to 100 and data.frame() used to create the output of this task, a data frame containing the gene names and their respective fold change values.
 
 {{Vspace}}
 
