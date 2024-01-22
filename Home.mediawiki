@@ -16,3 +16,4 @@ Welcome to the Kobi Schmalenberg BCB420 Course Journal!
 # [[Chapter 2: General Course Prep Review]]
 # [[Chapter 3: Plagiarism]]
 # [[Chapter 4: Pushing Docker Image and Rstudio Setup]]
+# [[Chapter 5: R Basics]]
