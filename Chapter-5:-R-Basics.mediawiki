@@ -21,6 +21,15 @@ __TOC__
 ;Activity 2: ?
 : The title of this activity will make sense as you keep reading. For this activity I learned about help functions of R. <pre>help()</pre> is one of them but I prefer to use <pre>?<func></pre> I've also learned something useful when trying to find all the functions currently available including a string keyword <pre>apropos(<"keyword">)</pre>Apropos is case-insensitive to note.
 
+;Activity 3: R Data Types
+: This activity has me learning the different essential R data types for this course.<br /> 
+* '''Scalar''': single value items
+* '''Vectors''': ordered sequences of scalars, must be of same data type
+* '''Matrices''': vectors with 1 or more dimensions
+* '''Data Frames''': spreadsheet-like objects, columns are like vectors, all columns must be the same length, columns may have different types
+* '''Lists''': contain items of any type, including matrices, functions, frames, lists...
+<br />
+'''Scalar Data''' <br />
 
 = 5.2 Conclusion and Outlook=
 
