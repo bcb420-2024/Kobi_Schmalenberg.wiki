@@ -10,7 +10,7 @@ __TOC__
 
 
 ;Time estimated 
-: 1hour; taken xxmin h; date started: 2024-01-18; date completed: 2024-01-XX
+: 1h; taken 1h; date started: 2024-01-18; date completed: 2024-01-18
 
 
 = 4.1 Progress=
@@ -19,7 +19,44 @@ __TOC__
 : For this I ran the following command in powershell <pre>docker commit -p <course image ID> <myusername>/bcb420image:version1 </pre>. In order to even find the course image ID I had to run <pre> docker image ls </pre> first. I then needed to push this to my dockerhub repository. To do this I ran <pre> docker logout </pre> and <pre> docker login </pre> followed by my login credentials before running <pre> docker push <myusername>/bcb420image:version1 </pre> to push to dockerhub.
 
 ;Activity 2: RStudio Setup and Homework Assignment
-: placeholder
+: It was relatively easy to setup RStudio as from docker desktop you can just select open in browser. This takes you to a RStudio sign-in page where I signed up using the password previously inputted in the initial setup of the container. For the homework assignment I produced the following code:
+<source lang="r">
+# Set seed for reproducibility
+set.seed(123)
+
+# Create a 5 by 10 matrix of random integers
+data_matrix <- matrix(sample(1:100, 50, replace = TRUE), nrow = 5, ncol = 10)
+
+# # Define column names
+colnames(data_matrix) <- c("cond1", "cond2", "cond3", "cond4", "cond5", "ctrl1", "ctrl2", "ctrl3", "ctrl4", "ctrl5")
+
+# # Define row names
+rownames(data_matrix) <- paste("gene", 1:5, sep = "")
+
+# # Print the original matrix
+print("Original Matrix:")
+print(data_matrix)
+
+# # Function to compute fold change for each gene
+compute_fold_change <- function(data_matrix) {
+  cond_mean <- apply(data_matrix[, 1:5], 1, mean)
+  ctrl_mean <- apply(data_matrix[, 6:10], 1, mean)
+  
+  fold_change <- cond_mean / ctrl_mean
+  return(fold_change)
+}
+
+# # Compute fold change for each gene
+fold_change_values <- compute_fold_change(data_matrix)
+
+# # Create a data frame with fold change values
+fold_change_df <- data.frame(Gene = rownames(data_matrix), FoldChange = fold_change_values)
+
+# # Print the fold change data frame
+print("\nFold Change Values:")
+print(fold_change_df)
+</source>
+which computes the fold change for each gene, each gene is simply assigned random values in the spirit of practicing R.
 
 = 4.2 Conclusion and Outlook=
 
