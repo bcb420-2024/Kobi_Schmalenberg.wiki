@@ -29,9 +29,12 @@ __TOC__
 * '''Data Frames''': spreadsheet-like objects, columns are like vectors, all columns must be the same length, columns may have different types
 * '''Lists''': contain items of any type, including matrices, functions, frames, lists...
 
+;Activity 3: the rest...
+: At this point I have been going through the rest of R basics and haven't written much as most of the learning involves concepts transferable from my knowledge of other languages. There have been numerous functions that are helpful but it is needless to put them all in my journal of progress.
+
 = 5.2 Conclusion and Outlook=
 
-Very useful information about the data types of R, how to check what type your variable is, as well as a multitude of vector manipulation concepts have been reviewed. Very similar to python programming with some variation that makes mutating vectors a lot easier.
+Very useful information about the data types of R, how to check what type your variable is, as well as a multitude of vector manipulation concepts have been reviewed. Very similar to python programming with some variation that makes mutating vectors a lot easier. 
 
 {{Vspace}}
 
