@@ -30,7 +30,10 @@ __TOC__
 * '''Lists''': contain items of any type, including matrices, functions, frames, lists...
 
 ;Activity 3: the rest...
-: At this point I have been going through the rest of R basics and haven't written much as most of the learning involves concepts transferable from my knowledge of other languages. There have been numerous functions that are helpful but it is needless to put them all in my journal of progress.
+: At this point I have been going through the rest of R basics and haven't written much as most of the learning involves concepts transferable from my knowledge of other languages. There have been numerous functions that are helpful but it is needless to put them all in my journal of progress. Just reading through doesn't allow me to retain much so I anticipate a constant learning cycle throughout the semester.
+
+;Activity 4: R Style
+: Global variables should be written using ALL CAPS. Don't use attach(). Don't repeat code. Always end code with an # END comment. These are my brief takeaways from the R styling chapter.
 
 = 5.2 Conclusion and Outlook=
 
