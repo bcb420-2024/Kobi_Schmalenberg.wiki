@@ -15,11 +15,15 @@ __TOC__
 =0.2 Week 2=
 ;NA
 
+<hr>
+
 =0.3 Week 3=
 ; [https://pubmed.ncbi.nlm.nih.gov/31341269/ RNA Sequencing - the teenage years:]
 : The article states that the method of RNA sequencing(RNA-seq) is to start with extraction of RNA, then proceeding with mRNA enrichment/ribosomal RNA depletion, followed by cDNA synthesis and the preparation of an adaptor-ligated sequencing library. After these steps follows the computational steps which include alignment or assembly of sequencing reads to a transcriptome, quantification, filtering and normalization, and statistical modelling.
 : Long-read sequencing have the ability to obtain more of individual transcripts however are lacking in terms of high throughput analysis, error rates and reliance on high-quality RNA libraries when compared to short-read sequencing.
 : Overall, RNA-seq is highly valuable and is already an industry standard in many clinics/laboratories. It's uses will continue to grow and long-read sequencing if made more reliable may take over short-read sequencing and bring RNA analyses to even greater heights.
+
+<hr>
 
 =0.4 Week 4=
 ;
