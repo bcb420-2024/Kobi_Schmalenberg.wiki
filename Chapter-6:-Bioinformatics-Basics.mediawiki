@@ -1,0 +1,30 @@
+
+__TOC__
+
+
+<!-- BEGIN template for one entry -->
+= 5.0 Objective and Time Estimation =
+
+;Objective
+: To go through and learn the R basics modules for this course.
+
+
+;Time estimated 
+: 0.5h; taken hr; date started: 2024-02-03; date completed: 2024-02-03
+
+
+= 5.1 Progress=
+
+;Activity 1: Data Storage Methods
+: One method when you do not need robustness in your data is to simply use a text file. Spreadsheets are often used too. Storing data in R itself can be incredibly useful since we are dealing with data manipulation and analysis using R. R can also parse XML, JSON data as well as connect to external databases like mySQL or PostgreSQL. mySQL may be useful if we know our dataset will end up containing a very large number of entries, or if we need multiple users to work on it, etc. Entity-Relationship Diagram (ERD) may be useful and can be incorporated in SQL as well.
+
+;Activity 2: 
+RefSeq is a non-redudant database and is the preferred protein sequence version for this course. PubMed is a key database along with NCBI. A useful way to quickly gain access to articles behind a pay wall with my UofT login credentials is to click on a bookmark link created with the link <pre>javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0</pre>
+
+= 5.2 Conclusion and Outlook=
+
+
+
+{{Vspace}}
+
+<!-- END of template for one entry -->
