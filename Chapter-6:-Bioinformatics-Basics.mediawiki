@@ -10,7 +10,7 @@ __TOC__
 
 
 ;Time estimated 
-: 0.5h; taken hr; date started: 2024-02-03; date completed: 2024-02-03
+: 0.5h; taken 0.5 hr; date started: 2024-02-03; date completed: 2024-02-03
 
 
 = 5.1 Progress=
