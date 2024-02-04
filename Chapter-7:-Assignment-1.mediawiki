@@ -16,7 +16,7 @@ __TOC__
 = 7.1 Progress=
 
 ;Activity 1: Finding and Choosing a Dataset
-: In order to find a dataset I followed my instructor, Ruth Isserlin's advice on filtering for recent ''Homo sapiens'' studies while also looking for topics of interest. I was initially looking for datasets with relation to microsatellites in DNA as this is related to a current project of mine however I didn't find publications that interested me enough so I kept looking. I eventually found a publication/dataset about Major Depressive Disorder that piqued my interest and checked all of the filtering boxes. It can be found here: (GSE208438)[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438]. Hopefully it gets accepted and I can move forward on the assignment with this dataset. :)
+: In order to find a dataset I followed my instructor, Ruth Isserlin's advice on filtering for recent ''Homo sapiens'' studies while also looking for topics of interest. I was initially looking for datasets with relation to microsatellites in DNA as this is related to a current project of mine however I didn't find publications that interested me enough so I kept looking. I eventually found a publication/dataset about Major Depressive Disorder that piqued my interest and checked all of the filtering boxes. It can be found here: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]. Hopefully it gets accepted and I can move forward on the assignment with this dataset. :)
 
 ;Activity 2: 
 :
