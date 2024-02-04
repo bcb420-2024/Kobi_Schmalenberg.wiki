@@ -19,10 +19,12 @@ __TOC__
 : One method when you do not need robustness in your data is to simply use a text file. Spreadsheets are often used too. Storing data in R itself can be incredibly useful since we are dealing with data manipulation and analysis using R. R can also parse XML, JSON data as well as connect to external databases like mySQL or PostgreSQL. mySQL may be useful if we know our dataset will end up containing a very large number of entries, or if we need multiple users to work on it, etc. Entity-Relationship Diagram (ERD) may be useful and can be incorporated in SQL as well.
 
 ;Activity 2: 
-RefSeq is a non-redudant database and is the preferred protein sequence version for this course. PubMed is a key database along with NCBI. A useful way to quickly gain access to articles behind a pay wall with my UofT login credentials is to click on a bookmark link created with the link <pre>javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0</pre>
+:RefSeq is a non-redudant database and is the preferred protein sequence version for this course. PubMed is a key database along with NCBI. A useful way to quickly gain access to articles behind a pay wall with my UofT login credentials is to click on a bookmark link created with the link <pre>javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0</pre>
+
+:Other useful databases may include SGD for yeast models and STRING for functional interactions.
 
 = 5.2 Conclusion and Outlook=
-
+: These databases are not new to me however I am not extremely experienced. Hopefully I learn more from them in this course and also have an easier time with the learning curve because of my previous course experience. A take home question is whether to use FASTA or FASTAQ formatting for storing sequences. Personally I think I'd prefer FASTA, no need for any preamble, just give me the sequence.
 
 
 {{Vspace}}
