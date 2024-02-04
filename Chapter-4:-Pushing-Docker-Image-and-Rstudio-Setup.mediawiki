@@ -16,7 +16,8 @@ __TOC__
 = 4.1 Progress=
 
 ;Activity 1: Image Creation and Pushing to Docker/Git Hub
-: For this I ran the following command in powershell <pre>docker commit -p <course image ID> <myusername>/bcb420image:version1 </pre> In order to even find the course image ID I had to run <pre> docker image ls </pre> first. I then needed to push this to my dockerhub repository. To do this I ran <pre> docker logout </pre> and <pre> docker login </pre> followed by my login credentials before running <pre> docker push <myusername>/bcb420image:version1 </pre> to push to dockerhub.
+: For this I ran the following command in powershell <pre>docker commit -p <course image ID> <myusername>/bcb420image:version1 </pre> In order to even find the course image ID I had to run <pre> docker image ls </pre> first. I then needed to push this to my dockerhub repository. To do this I ran <pre> docker logout </pre> and <pre> docker login </pre> followed by my login credentials before running <pre> docker push <myusername>/bcb420image:version1 </pre> to push to dockerhub. 
+Edit Feb 2024: realized I used unconventional methods here, I needed to create  simply dockerfile that can now be found on my main repository in the 1st homework assignment and then build the image from there. I pushed my image to dockerhub but that may have not been necessary, we live and we learn.
 
 ;Activity 2: RStudio Setup and Homework Assignment
 : It was relatively easy to setup RStudio as from docker desktop you can just select open in browser. This takes you to a RStudio sign-in page where I signed up using the password previously inputted in the initial setup of the container. For the homework assignment I produced the following code:
