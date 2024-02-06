@@ -26,4 +26,5 @@ __TOC__
 <hr>
 
 =0.4 Week 4=
-;
+;[https://doi.org/10.1093/bib/bbx008 RNA-seq Normalization Methods]
+: Normalization in high-throughput RNA sequencing data analysis is of vast importance. Normalization is a requirement to make accurate analysis of the differences between gene expression. 
