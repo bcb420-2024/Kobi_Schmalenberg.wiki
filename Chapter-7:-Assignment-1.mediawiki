@@ -6,11 +6,11 @@ __TOC__
 = 7.0 Objective and Time Estimation =
 
 ;Objective
-: To find a dataset that I will be using for the rest of the semester throughout multiple assignments.
+: To find a dataset that I will be using for the rest of the semester throughout multiple assignments and conduct initial processing on the datasets.
 
 
 ;Time estimated 
-: 0.5h; taken 1 hr; date started: 2024-02-03; date completed: 2024-02-04
+: 5h; taken 0.5 so far hr; date started: 2024-02-03; date completed: 2024-02-XX
 
 
 = 7.1 Progress=
@@ -18,8 +18,8 @@ __TOC__
 ;Activity 1: Finding and Choosing a Dataset
 : In order to find a dataset I followed my instructor, Ruth Isserlin's advice on filtering for recent ''Homo sapiens'' studies while also looking for topics of interest. I was initially looking for datasets with relation to microsatellites in DNA as this is related to a current project of mine however I didn't find publications that interested me enough so I kept looking. I eventually found a publication/dataset about Major Depressive Disorder that piqued my interest and checked all of the filtering boxes. It can be found here: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]. Hopefully it gets accepted and I can move forward on the assignment with this dataset. :)
 
-;Activity 2: 
-:
+;Activity 2: Cleaning the Data and Mapping to HUGO Symbols
+: 
 
 = 7.2 Conclusion and Outlook=
 :
