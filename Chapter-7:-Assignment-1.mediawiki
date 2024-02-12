@@ -10,7 +10,7 @@ __TOC__
 
 
 ;Time estimated 
-: 5h; taken 3.5 so far hr; date started: 2024-02-03; date completed: 2024-02-XX
+: 5h; taken 7.5 so far hr; date started: 2024-02-03; date completed: 2024-02-XX
 
 
 = 7.1 Progress=
@@ -19,7 +19,12 @@ __TOC__
 : In order to find a dataset I followed my instructor, Ruth Isserlin's advice on filtering for recent ''Homo sapiens'' studies while also looking for topics of interest. I was initially looking for datasets with relation to microsatellites in DNA as this is related to a current project of mine however I didn't find publications that interested me enough so I kept looking. I eventually found a publication/dataset about Major Depressive Disorder that piqued my interest and checked all of the filtering boxes. It can be found here: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]. Hopefully it gets accepted and I can move forward on the assignment with this dataset. :)
 
 ;Activity 2: Cleaning the Data and Mapping to HUGO Symbols
-: So far the creation of my [https://github.com/bcb420-2024/Kobi_Schmalenberg/blob/main/Assignment%201/Assignment%201%20Notebook.nb.html RNotebook] has been going well. There was and still is some confusion on what I actually have to do, and how the HUGO symbols come into play. I have 
+: So far the creation of my [https://github.com/bcb420-2024/Kobi_Schmalenberg/blob/main/Assignment%201/Assignment%201%20Notebook.nb.html RNotebook] has been going well. There was and still is some confusion on what I actually have to do, and how the HUGO symbols come into play.
+: I have managed to determine that most of the dataset's row names are already mapped to HUGO symbols while the others are not able to be mapped as they do not exist.
+: I have also done work now to clean a few important data tables so that they can be used in downstream analyses and normalization of my data.
+
+;Activity 3: Normalization
+: Initial attempts to normalize data using DESeq2 yielded results that I am unsure are valid or not. There are a number of NA outcomes in the data and it is hard to interpret. Further research and testing must be done and will be done soon.
 
 = 7.2 Conclusion and Outlook=
 :
