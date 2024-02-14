@@ -10,10 +10,13 @@ __TOC__
 
 
 ;Time estimated 
-: 5h; taken 7.5 so far hr; date started: 2024-02-03; date completed: 2024-02-XX
+: 5h; taken 13hr; date started: 2024-02-03; date completed: 2024-02-13
 
 
 = 7.1 Progress=
+
+;Activity 0: Clarifications
+: My edits into this journal were in chunks as during the process of creating my Rnotebook, I fell deep into the rabbit hole of trying to complete all of the tasks before actually writing things down. That being said, I utilized my own comments within my Rnotebook to help guide my entries into the journal. After each night of working I went to make entries into this journal so I hope that this displays my progression. Also note that each new line in the text under each activity is a new update to the journal.
 
 ;Activity 1: Finding and Choosing a Dataset
 : In order to find a dataset I followed my instructor, Ruth Isserlin's advice on filtering for recent ''Homo sapiens'' studies while also looking for topics of interest. I was initially looking for datasets with relation to microsatellites in DNA as this is related to a current project of mine however I didn't find publications that interested me enough so I kept looking. I eventually found a publication/dataset about Major Depressive Disorder that piqued my interest and checked all of the filtering boxes. It can be found here: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]. Hopefully it gets accepted and I can move forward on the assignment with this dataset. :)
@@ -25,10 +28,13 @@ __TOC__
 
 ;Activity 3: Normalization
 : Initial attempts to normalize data using DESeq2 yielded results that I am unsure are valid or not. There are a number of NA outcomes in the data and it is hard to interpret. Further research and testing must be done and will be done soon.
+: I was unable to do in-depth normalizations after hours of attempts and trying both DESeq2 and edgeR packages. The plots that resulted were unreadable and had missing data. Due to inefficient time-management and starting the assignment late, I was unable to produce graphs for my data regarding normalization. I did manage to create a normalized data table very simply that can be seen in the notebook in my repository.
+
+;Activity 4: Interpret, and Document
+: This section was relatively simple, answer the provided questions. An interesting part here was using the bib functionality to create references to articles that I used. This felt like a cool way to make references.
 
 = 7.2 Conclusion and Outlook=
-:
-
+: For future assignments, it is clear that I need to start earlier as I may run into very troubling issues that limit my ability to produce an optimal result. This assignment was a good way for me to learn more of R as well as making Rnotebooks for the first time. I appreciate the assignment and I hope that my mishaps with normalization will not haunt me in downstream assignments.
 
 {{Vspace}}
 
