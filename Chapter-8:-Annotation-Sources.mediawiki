@@ -22,7 +22,7 @@ __TOC__
 : Originally published in 1999 and continually updated as can be seen here from a 20th anniverary journal article: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7778928/#:~:text=Founded%20in%201999%2C%20InterPro%20has,resources%20for%20protein%20family%20annotation. The InterPro protein families and domains database: 20 years on].
 
 # Is this annotation set updated regularly or is it a static source?
-: Yes, InterPro is updated regularly.
+: Yes, InterPro is updated regularly. On an [https://academic.oup.com/nar/article/51/D1/D418/6814474 8-week] release cycle.
 
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 : [https://www.ebi.ac.uk/interpro/download/ Download site].
