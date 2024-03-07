@@ -15,22 +15,22 @@ __TOC__
 
 = 8.1 Questions to Answer=
 
-# What sort of data is it? What sort of information does it offer us?
+* What sort of data is it? What sort of information does it offer us?
 : [https://www.ebi.ac.uk/interpro/ InterPro] provides protein family, domain, and functional site data. It is typically used in protein sequence analysis as well as classification.
 
-# When and where was it published? Was it published?
+* When and where was it published? Was it published?
 : Originally published in 1999 and continually updated as can be seen here from a 20th anniverary journal article: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7778928/#:~:text=Founded%20in%201999%2C%20InterPro%20has,resources%20for%20protein%20family%20annotation. The InterPro protein families and domains database: 20 years on].
 
-# Is this annotation set updated regularly or is it a static source?
+* Is this annotation set updated regularly or is it a static source?
 : Yes, InterPro is updated regularly. On an [https://academic.oup.com/nar/article/51/D1/D418/6814474 8-week] release cycle.
 
-# Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+* Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 : [https://www.ebi.ac.uk/interpro/download/ Download site].
 
-# How is the data formatted and released? Does it exist in some sort of standard file format?
+* How is the data formatted and released? Does it exist in some sort of standard file format?
 : Data can be found in the TXT, TSV, TAR, and XML formats. Some of which are compressed.
 
-# What identifiers are associated with these annotations?
+* What identifiers are associated with these annotations?
 : Annotations in InterPro are associated with InterPro accession numbers, and cross-references to other databases.
 
 {{Vspace}}
