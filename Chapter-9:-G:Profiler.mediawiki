@@ -6,22 +6,45 @@ __TOC__
 = 9.0 Objective and Time Estimation =
 
 ;Objective
-: To find an annotation set for human genes.
+: To perform enrichment analysis on a given dataset for practice.
 
 
 ;Time estimated 
-: 1h; taken hr; date started: 2024-02-26; date completed: 2024-02-26
+: 1h; taken hr 1; date started: 2024-03-07; date completed: 2024-03-07
 
 
 = 9.1 Questions to Answer=
 
 * What is the top term returned in each data source?
-
 * How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
 * How many genes from our query are found in the above genesets?
 
 * Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+: To answer all of these questions I formatted the results from my R script as below:
+: {| class="wikitable"
+|+ Initial Results
+! source !! top_term_id !! num_genes_term !! num_genes_term_query !! intersection_size_term
+|-
+| GO:BP || GO:0002376 || 542733 || 623475 || 35147
+|-
+| REAC || REAC:R-HSA-168256 || 22285 || 49468 || 2239
+|-
+| WP || WP:WP3945 || 3441 || 17640 || 664
+|}
+: {| class="wikitable"
+|+ Limited Results
+! source !! top_term_id !! num_genes_term !! num_genes_term_query !! intersection_size_term
+|-
+| GO:BP || GO:0019882 || 50698 || 422875 || 8480
+|-
+| REAC || REAC:R-HSA-198933 || 7798 || 41168 || 1090
+|-
+| WP || WP:WP3945 || 2966 || 17052 || 618
+|}
+
+
 
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
