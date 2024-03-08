@@ -33,7 +33,7 @@ __TOC__
 |-
 | WP || WP:WP3945 || 3441 || 17640 || 664
 |}
-: {| class="wikitable"
+{| class="wikitable"
 |+ Limited Results
 ! source !! top_term_id !! num_genes_term !! num_genes_term_query !! intersection_size_term
 |-
