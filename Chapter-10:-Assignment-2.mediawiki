@@ -1,0 +1,25 @@
+
+__TOC__
+
+
+<!-- BEGIN template for one entry -->
+= 10.0 Objective and Time Estimation =
+
+;Objective
+: To perform differential analysis on previously normalized data as well as threshold analysis.
+
+
+;Time estimated 
+: 10h; taken 8hr; date started: 2024-02-03; date completed: 2024-02-13
+
+
+= 10.1 Progress=
+
+;Activity 0: 
+
+= 10.2 Conclusion and Outlook=
+: 
+
+{{Vspace}}
+
+<!-- END of template for one entry -->
