@@ -10,12 +10,21 @@ __TOC__
 
 
 ;Time estimated 
-: 10h; taken 8hr; date started: 2024-02-03; date completed: 2024-02-13
+: 10h; taken 13hr; date started: 2024-02-03; date completed: 2024-02-13
 
 
 = 10.1 Progress=
 
-;Activity 0: 
+;Activity 0: Summarizing Assignment 1
+: This part took a while for me as I had some outstanding work to do that I couldn't finish in A1 such as normalizing my data and creating plots for it. I completed this with less resistance as when I was trying to do this part before A1's submission date. My data isn't great, but there are clear differences after normalization.
+
+;Activity 1: Differential Gene Expression
+: Following the professor in lectures allowed me to perform this analysis relatively smoothly. The hard part was interpreting my results and really understanding what was going on. Using edgeR was very beneficial in this case as it was quite streamline and easy to use.
+: Generating the heatmap was quite troublesome, I ran into R crashing issues as my heatmap was too large to plot, etc. I luckily found success when generating a heatmap on only the top results/hits from my data instead of the entire set.
+
+;Activity 2: Threshold Over-representation Analysis
+: Thus far I have managed to enrich my data and have prepared various things for analysis on another day. My biggest issues throughout this activity was that I was trying to perform enrichment based on the Interpro annotation set as I had chosen in the second homework assignment. This, I found out after some time, was not possible and/or very difficult so I pivoted to using Gene Ontology as the methods for GO enrichment are much more well documented and easy to use.
+:
 
 = 10.2 Conclusion and Outlook=
 : 
