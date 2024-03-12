@@ -21,3 +21,4 @@ Welcome to the Kobi Schmalenberg BCB420 Course Journal!
 # [[Chapter 7: Assignment 1]]
 # [[Chapter 8: Annotation Sources]]
 # [[Chapter 9: G:Profiler]]
+# [[Chapter 10: Assignment 2]]
