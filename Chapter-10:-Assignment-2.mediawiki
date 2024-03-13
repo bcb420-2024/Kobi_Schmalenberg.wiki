@@ -24,10 +24,13 @@ __TOC__
 
 ;Activity 2: Threshold Over-representation Analysis
 : Thus far I have managed to enrich my data and have prepared various things for analysis on another day. My biggest issues throughout this activity was that I was trying to perform enrichment based on the Interpro annotation set as I had chosen in the second homework assignment. This, I found out after some time, was not possible and/or very difficult so I pivoted to using Gene Ontology as the methods for GO enrichment are much more well documented and easy to use.
-:
+: Further analysis went smoothly and I was able to extract valuable data.
+
+;Activity 3: Interpretation
+: This section was very difficult, it was hard to gather the conclusions and results from the original scientific paper that had direct relation to my dataset as this is not made clear. I managed to find a few pieces of supporting data from my analysis but was unfortunately unable to locate an alternative publication that gave similar supporting results.
 
 = 10.2 Conclusion and Outlook=
-: 
+: This assignment was much easier to setup and do as a result of my practice from assignment 1, though the tasks were more difficult and it was problematic trying to produce meaningful figures.
 
 {{Vspace}}
 
