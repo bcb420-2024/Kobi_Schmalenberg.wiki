@@ -71,3 +71,6 @@ __TOC__
 : Key advantages of GSEA include its ease of interpretation, signal enhancement capabilities by considering collective gene behavior, and leading-edge analysis to define gene subsets for result elucidation.
 : Compared to other tools, GSEA offers several benefits. It evaluates all genes in an experiment and assesses significance by permuting class labels, preserving gene-gene correlations for a more accurate null model.
 : The article emphasizes GSEA's flexibility, noting its initial molecular signature database comprising various gene sets and potential for further expansion through perturbation experiments and computational analyses.
+
+= 1.1 Week 11=
+; []
