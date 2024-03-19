@@ -34,3 +34,8 @@ __TOC__
 
 =0.5 Week 5=
 ; [https://www.nature.com/articles/nprot.2013.099 EdgeR/DESeq]
+:The article describes a computational and statistical workflow for RNA sequencing (RNA-seq) analysis, focusing on the identification of differentially expressed genes across various conditions. It emphasizes the importance of read counting, handling biological variability, quality control checks, and statistical modeling. The workflow is primarily based on the R language and Bioconductor software, using tools like DESeq and edgeR. RNA-seq has diverse applications such as relative expression analysis, alternative splicing, and discovery of novel transcripts. Despite various tools available for count-based RNA-seq analysis, DESeq and edgeR remain among the top performers. The workflow is designed for users new to the field or R, focusing on a standard analysis of RNA-seq experiments comparing two groups of samples with the option to account for additional factors. However, users are encouraged to adapt the pipeline to their specific experimental designs, with further considerations not covered in the protocol.
+
+=0.6 Week 6=
+; [https://www.biorxiv.org/content/10.1101/2024.01.21.576131v1 EdgeR 4.0]
+:
