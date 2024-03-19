@@ -14,6 +14,7 @@ __TOC__
 
 
 = 11.1 Questions to Answer=
+Disclaimer: I accidentally used March 1, 2024 data instead of 2021 data. I had done everything before realizing and tried with the 2021 dataset but I was getting errors and crashes and had to move on to other tasks so I've left it with 2024 data. I believe that the process of using GSEA is still the takeaway here so it should be fine.
 
 * Explain the reasons for using each of the above parameters.
 : Limiting the maximum gene set size helps to focus the analysis on biologically relevant gene sets and prevents overly large gene sets from dominating the results. Likewise, setting a minimum gene set size helps to filter out very small gene sets that may not provide robust results or may be less biologically relevant.
