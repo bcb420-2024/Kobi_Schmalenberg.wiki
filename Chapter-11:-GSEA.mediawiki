@@ -6,20 +6,33 @@ __TOC__
 = 11.0 Objective and Time Estimation =
 
 ;Objective
-: ??????
+: To learn to use GSEA and perform enrichment analysis.
 
 
 ;Time estimated 
-: 2h; taken hr ?; date started: 2024-03-19; date completed: 2024-03-19
+: 2h; taken hr 3; date started: 2024-03-19; date completed: 2024-03-19
 
 
 = 11.1 Questions to Answer=
 
 * Explain the reasons for using each of the above parameters.
-* What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+: Limiting the maximum gene set size helps to focus the analysis on biologically relevant gene sets and prevents overly large gene sets from dominating the results. Likewise, setting a minimum gene set size helps to filter out very small gene sets that may not provide robust results or may be less biologically relevant.
+* What is the top gene set returned for the Mesenchymal sub type?
+: Hallmark Epithelial Mesenchymal Transition was the top gene set returned.
 ** What is its pvalue, ES, NES and FDR associated with it.
+: Nominal p-value: 0.0, ES: 0.8653797, NES: 2.5404062, FDR: 0.0
 ** How many genes in its leading edge?
+: 56% = 3221*0.56 = 1803.76 =~ 1804 genes.
 ** What is the top gene associated with this geneset.
+: FBN1.
+* What is the top gene set returned for the Immunoreactive subtype? 
+: Hallmark Interferon Alpha Response.
+** What is its pvalue, ES, NES and FDR associated with it.
+: Nominal p-value: 0.0, ES: -0.8557666, NES: -2.903968, FDR: 0.0.
+** How many genes in its leading edge?
+: 73% = 2512*0.73 = 1833.76 =~ 1834 genes.
+** What is the top gene associated with this geneset.
+:PROCR
 
 {{Vspace}}
 
