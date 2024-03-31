@@ -23,3 +23,4 @@ Welcome to the Kobi Schmalenberg BCB420 Course Journal!
 # [[Chapter 09: G:Profiler]]
 # [[Chapter 10: Assignment 2]]
 # [[Chapter 11: GSEA]]
+# [[Chapter 12: Assignment 3]]
